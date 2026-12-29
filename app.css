@@ -1,0 +1,9 @@
+@font-face {
+  font-family: "Honeymoon";
+  src: url("./ABCHoneymoon-Medium-Trial.otf");
+}
+
+.title {
+  font-family: "Honeymoon";
+  font-size: 3rem;
+}
